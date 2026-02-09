@@ -1,0 +1,23 @@
+<div id="silhouetteDefinition_xoxx_4174843308"><p>Specifies how the tool behaves on the outer edge of the silhouette:</p>
+<ul>
+<li><b>Tool contact on outer edges</b> - The contact point, which is the point on the tool that contacts the part, determines the end of the cutting area. On shallow areas, the tool may move further than the end of the edge to ensure it cuts to the edge of the surface.</li>
+<li><b>Top of vertical walls</b> - Causes the tool to roll over an outer edge. The tool may also machine the top area of a nearby vertical wall.</li>
+<li><b>Bottom of vertical walls</b> - The tool machines top surfaces and also reaches the bottom of any nearby vertical walls.</li>
+</ul>
+<table class="tipTable" cellspacing="10">
+<tr>
+<td><center><img border="0" width="200" height="142" src="../images/geodesic_silhouette_defined_for_contact_on_outer_edges.png"/></center></td>
+<td><center><img border="0" width="200" height="142" src="../images/geodesic_silhouette_defined_for_top_walls.png"/></center></td>
+</tr><tr>
+<td><center><p><b>Tool contact on outer edges</b></p></center></td>
+<td><center><p><b>Top of vertical walls</b></p></center></td>
+</tr></table>
+
+<table class="tipTable" cellspacing="10">
+<tr>
+<td><center><img border="0" width="200" height="142" src="../images/geodesic_silhouette_defined_for_bottom_walls.png"/></center></td>
+</tr><tr>
+<td><center><p><b>Bottom of vertical walls</b></p></center></td>
+</tr></table>
+<p><b>Note:</b> You need to specify a surface as a <b>Drive Surface</b> if you want that surface to be considered during toolpath calculation. For example, you need to include the nearby vertical walls as <b>Drive Surfaces</b> when using the <b>Bottom of vertical walls</b> option.</p>
+</div>

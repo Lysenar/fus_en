@@ -1,0 +1,15 @@
+<div id="shaftAndHolderMode_xoxx_1400112997"><p>Specifies how to handle a collision between the shaft or holder and the part when performing cutting moves.</p>
+<p>Collisions are scenarios where the shaft or holder cannot stay clear from the part by the specified clearances.</p>
+<p><b>Detect tool length</b> - The tool is automatically extended further out of the holder to maintain the specified clearances. A message indicating how far the tool is extended appears in the toolpath log.</p>
+<p><b>Fail on collision</b> - Aborts toolpath calculation when a collision is detected.</p>
+<p><b>Skip colliding holes</b> - Skips any holes where collisions are detected. The tool moves onto the next available hole that is safe to cut.</p>
+<table class="tipTable" cellspacing="10">
+<tr>
+<td><center><img border="0" width="100" height="100" src="../images/shaftAndHolderMode_Disabled.png"/></center></td>
+<td><center><img border="0" width="100" height="100" src="../images/shaftAndHolderMode_DetectLenght.png"/></center></td>
+</tr><tr>
+<td><center><p><b>Deselected</b></p></center></td>
+<td><center><p><b>Detect tool length</b></p></center></td>
+</tr></table>
+<p><b>Important:</b> Use toolpath simulation to check for collisions against stock.</p>
+</div>

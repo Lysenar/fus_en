@@ -1,0 +1,16 @@
+<div id="polarMode_xxxx"><p>Specifies how to calculate the machine's polar movements.</p>
+<p><b>Automatic</b> - Lets the post processor decide to use <b>In computer</b> or <b>In control</b> depending on the machine’s capability.</p>
+<p><b>In computer</b> – Choose this option if your machine controller does not have built-in support for polar cycles. In this case, the post processor outputs arcs containing linearized and C-axis moves. With this option, you can view the machine's movements using machine simulation.</p>
+<p><b>In control</b> – If your machine controller supports polar cycles (such as G12.1) then standard 2D profiles including arcs can directly produce polar interpolated moves on the machine. With this option, you can perform toolpath radius compensation.</p>
+<table class="tipTable" cellspacing="10">
+<tr>
+<td><center><img border="0" width="180" height="115" src="../images/polar_milling_in_computer_simulation.png"/></center></td>
+<td><center><img border="0" width="180" height="115" src="../images/polar_milling_in_control.png"/></center></td>
+</tr><tr>
+<td><center><p><b>In Computer</b> <br>
+View machine movements <br>
+with machine simulation</p></center></td>
+<td><center><p><b>In Control</b> <br>
+Interpolated moves</p></center></td>
+</tr></table>
+</div>
